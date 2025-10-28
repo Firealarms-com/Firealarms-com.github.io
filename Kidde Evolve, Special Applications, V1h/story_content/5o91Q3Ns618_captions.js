@@ -1,0 +1,1 @@
+window.globalLoadJsAsset('story_content/5o91Q3Ns618_captions.js', {"captions":[{"langCode":"en-US","data":"WEBVTT%0D%0A%0D%0ANOTE%0D%0AKind:%20captions%0D%0ASource:%20Articulate%20Closed%20Captions%20Editor%0D%0ASource%20Version:%203.102.35072.0%0D%0A%0D%0A00:00:00.075%20--%3E%2000:00:02.154%0D%0ASounder%20Bases,%20Configuration%20#1%0D%0A%0D%0A"}]})
